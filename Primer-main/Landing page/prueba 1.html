@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Papelería La Escuelita</title>
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            color: white;
+        }
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            background-color: #141C29;
+            padding-top: 80px;
+        }
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15%;
+            height: 70px;
+            top: 0;
+            position: fixed;
+            width: 100%;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 10px 0;
+            background-color: #2D4263;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 18px;
+            padding: 10px 20px;
+            border-radius: 5px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        nav ul li a:hover {
+            color: #FFA726;
+        }
+        nav ul li a.active {
+            background-color: #FFA726;
+            color: #141C29;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="imagenes/LOGO.jpg" alt="logo">
+    </header>
+    <nav>
+        <ul class="menu">
+            <li><a href="#inicio" class="active">Inicio</a></li>
+            <li><a href="http://localhost/mark24/index15.php">Registro</a></li>
+            <li><a href="#compras">Compras</a></li>
+        </ul>
+    </nav>
+
+ <p>NUESTROS PRODUCTOS:</p>
+    <div id="contenedor" class="contenedor">
+        <div>
+            <img src="/borrador1.jpg" alt="producto 1">
+            <div class="informacion">
+                <p>Producto 1</p>
+                <p class="precio">$19<span>.99</span></p>
+                <button>Comprar</button>
+            </div>
+        </div>
+        <div>
+            <img src="imagenes/borrador2.jpg" alt="producto 2">
+            <div class="informacion">
+                <p>Producto 2</p>                   
+                <p class="precio">$20<span>.99</span></p>
+                <button>Comprar</button>
+            </div>
+        </div>
+        <div>
+            <img src="imagenes/borrador3.jpg" alt="producto 3">
+            <div class="informacion">
+                <p>Producto 3</p>                   
+                <p class="precio">$39<span>.99</span></p>
+                <button>Comprar</button>
+            </div>
+        </div>
+        <div>
+            <img src="imagenes/borrador4.jpg" alt="producto 4">
+            <div class="informacion">
+                <p>Producto 4</p>                   
+                <p class="precio">$49<span>.99</span></p>
+                <button>Comprar</button>
+            </div>
+        </div>
+        <div>
+            <img src="imagenes/borrador5.jpg" alt="producto 5">
+            <div class="informacion">
+                <p>Producto 5</p>                   
+                <p class="precio">$5<span>.99</span></p>
+                <button>Comprar</button>
+            </div>
+        </div>
+        <div>
+            <img src="imagenes/borrador_pizarron.jpg" alt="producto 6">
+            <div class="informacion">
+                <p>Producto 6</p>                   
+                <p class="precio">$6<span>.99</span></p>
+                <button>Comprar</button>
+            </div>
+        </div>
+        <div>
+            <img src="imagenes/borrador_pizarron2.jpg" alt="producto 7">
+            <div class="informacion">
+                <p>Producto 7</p>                   
+                <p class="precio">$29<span>.99</span></p>
+                <button>Comprar</button>
+            </div>
+        </div>
+        <div>
+            <img src="imagenes/cuaderno1.png" alt="producto 8">
+            <div class="informacion">
+                <p>Producto 8</p>                   
+                <p class="precio">$30<span>.99</span></p>
+                <button>Comprar</button>
+            </div>
+        </div>
+        <div>
+            <img src="imagenes/cuaderno 2.jpg" alt="producto 9">
+            <div class="informacion">
+                <p>Producto 9</p>                   
+                <p class="precio">$9<span>.99</span></p>
+                <button>Comprar</button>
+            </div>
+        </div>
+        <div>
+            <img src="imagenes/acuarelas1.jpg" alt="producto 10">
+            <div class="informacion">
+                <p>Producto 10</p>                   
+                <p class="precio">$9<span>.99</span></p>
+                <button>Comprar</button>
+            </div>
+        </div>
+        <div>
+            <img src="imagenes/acuarelas2.jpg" alt="producto 11">
+            <div class="informacion">
+                <p>Producto 11</p>                   
+                <p class="precio">$9<span>.99</span></p>
+                <button>Comprar</button>
+            </div>
+        </div>
+        <div>
+            <img src="imagenes/acuarelas3.jpg" alt="producto 12">
+            <div class="informacion">
+                <p>Producto 12</p>                   
+                <p class="precio">$9<span>.99</span></p>
+                <button>Comprar</button>
+            </div>
+        </div>
+        <div>
+            <img src="imagenes/agenda.jpg" alt="producto 13">
+            <div class="informacion">
+                <p>Producto 13</p>                   
+                <p class="precio">$9<span>.99</span></p>
+                <button>Comprar</button>
+            </div>
+        </div>
+        <div>
+            <img src="imagenes/agenda2.avif" alt="producto 14">
+            <div class="informacion">
+                <p>Producto 14</p>                   
+                <p class="precio">$9<span>.99</span></p>
+                <button>Comprar</button>
+            </div>
+        </div>
+        <div>
+            <img src="imagenes/calculadora.webp" alt="producto 15">
+            <div class="informacion">
+                <p>Producto 15</p>                   
+                <p class="precio">$9<span>.99</span></p>
+                <button>Comprar</button>
+            </div>
+        </div>
+        <div>
+            <img src="imagenes/carpeta1.jpg" alt="producto 16">
+            <div class="informacion">
+                <p>Producto 16</p>                   
+                <p class="precio">$9<span>.99</span></p>
+                <button>Comprar</button>
+            </div>
+        </div>
+        <div>
+            <img src="imagenes/carpeta2.jpg" alt="producto 17">
+            <div class="informacion">
+                <p>Producto 17</p>                   
+                <p class="precio">$9<span>.99</span></p>
+                <button>Comprar</button>
+            </div>
+        </div>
+        <div>
+            <img src="imagenes/cartulina.jpg" alt="producto 18">
+            <div class="informacion">
+                <p>Producto 18</p>                   
+                <p class="precio">$9<span>.99</span></p>
+                <button>Comprar</button>
+            </div>
+        </div>
+        <div>
+            <img src="imagenes/crayones1.jpg" alt="producto 19">
+            <div class="informacion">
+                <p>Producto 19</p>                   
+                <p class="precio">$9<span>.99</span></p>
+                <button>Comprar</button>
+            </div>
+        </div>
+        <div>
+            <img src="imagenes/crayones2.jpg" alt="producto 20">
+            <div class="informacion">
+                <p>Producto 20</p>                   
+                <p class="precio">$9<span>.99</span></p>
+                <button>Comprar</button>
+            </div>
+        </div>
+        <div>
+            <img src="imagenes/clips1.jpg" alt="producto 21">
+            <div class="informacion">
+                <p>Producto 21</p>                   
+                <p class="precio">$9<span>.99</span></p>
+                <button>Comprar</button>
+            </div>
+        </div>
+        <div>
+            <img src="imagenes/clips2.jpg" alt="producto 22">
+            <div class="informacion">
+                <p>Producto 22</p>                   
+                <p class="precio">$9<span>.99</span></p>
+                <button>Comprar</button>
+            </div>
+        </div>
+        <div>
+            <img src="imagenes/clips3.jpg" alt="producto 23">
+            <div class="informacion">
+                <p>Producto 23</p>                   
+                <p class="precio">$9<span>.99</span></p>
+                <button>Comprar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+
+       
+</body>
+</head>
+
+    <script>
+        // Seleccionar todos los enlaces
+        const menuLinks = document.querySelectorAll('.menu a');
+
+        // Añadir evento de clic a cada enlace
+        menuLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                // Eliminar la clase 'active' de todos los enlaces
+                menuLinks.forEach(item => item.classList.remove('active'));
+                // Añadir la clase 'active' al enlace clicado
+                this.classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>
